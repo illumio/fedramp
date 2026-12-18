@@ -1,0 +1,52 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "FR2230244107",
+    "ueiNumber": "MCUBG6MGTJK9",
+    "providerName": "Illumio, Inc.",
+    "serviceName": "Illumio Government Cloud",
+    "serviceAcronym": "IGC",
+    "serviceDescription": "Illumio Government Cloud is an easy, fast and proven Zero Trust Segmentation solution that stops ransomware and cyberattacks from spreading by delivering intelligent visibility, radically simple label-based policy creation, and automated segmentation and enforcement, all using a lightweight agent, known as the Virtual Enforcement Node (VEN). The VEN is the local component of Illumio Government Cloud, installed on each workload within a customer's environment. The VEN provides information about the workload and enforces policy rules by controlling Linux iptables or Windows Filtering Platform (WFP) policies on a workload. The VEN is included in the Illumio Government Cloud FedRAMP Package.",
+    "certificationType": "Rev5",
+    "certificationPath": "Agency",
+    "certificationClass": "C",
+    "website": "https://www.illumio.com/solutions/government",
+    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Illumio%20Logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government Community Cloud",
+    "businessCategory": [
+      "Cybersecurity & Risk Management",
+      "Legal & Policy",
+      "Network Management"
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Sales",
+      "contactEmail": "federalsales@illumio.com"
+    },
+    {
+      "contactType": "Security",
+      "contactEmail": "security@illumio.com"
+    }
+  ],
+  "assessor": {
+    "name": "Schellman Compliance, LLC",
+    "assessorID": "136571"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "Policy Compute Engine (PCE)",
+      "serviceDescription": "The orchestration platform, delivered as SaaS and accessed through a web browser. Administrators use it to pair agents, build and deploy network rules and monitor the environment. Security category (SSP FIPS 199 worksheet): Moderate overall; confidentiality Moderate, integrity Moderate, availability Low.",
+      "dateAvailable": "2024-08-21"
+    },
+    {
+      "serviceName": "Virtual Enforcement Node (VEN)",
+      "serviceDescription": "A lightweight agent installed on each protected workload. It manages the host firewall (iptables on Linux, Windows Filtering Platform on Windows) and sends telemetry to the PCE. Available for Red Hat Enterprise Linux 8 and Windows (Server and Workstation). Security category (SSP FIPS 199 worksheet): Moderate overall; confidentiality Moderate, integrity Moderate, availability Low.",
+      "dateAvailable": "2024-08-21"
+    }
+  ]
+}
